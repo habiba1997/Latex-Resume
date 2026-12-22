@@ -1,3 +1,11 @@
+# Resume in LaTeX
+
+The LaTeX source for a resume, with instructions for editing and compiling the document in Texmaker.
+
+Resume.tex contains the document structure and content.
+
+---
+
 # Latex-Resume
 My Resume using Latex (TexMaker) 
 
